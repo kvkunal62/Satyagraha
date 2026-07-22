@@ -1,0 +1,6 @@
+{
+  "name": "Satyagraha",
+  "description": "Offline-first BLE mesh emergency & resource network with localized offline resources, crowd-sourced hazard mesh, stress SOS, encrypted vault, and disguise mode.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
